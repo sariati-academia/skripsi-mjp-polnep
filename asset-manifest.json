@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/skripsi-mjp-polnep/static/css/main.892af0b3.css",
+    "main.js": "/skripsi-mjp-polnep/static/js/main.de824d30.js",
+    "static/js/453.36a4fe2a.chunk.js": "/skripsi-mjp-polnep/static/js/453.36a4fe2a.chunk.js",
+    "static/media/mjp.png": "/skripsi-mjp-polnep/static/media/mjp.5fb06a5283246edd8454.png",
+    "static/media/ichsan.png": "/skripsi-mjp-polnep/static/media/ichsan.5d68c37ab6f4c1361f4d.png",
+    "static/media/dika.png": "/skripsi-mjp-polnep/static/media/dika.3bb503e622ff7e3a6022.png",
+    "static/media/lidya.png": "/skripsi-mjp-polnep/static/media/lidya.5bef2c0069587c3f4a39.png",
+    "static/media/revi.png": "/skripsi-mjp-polnep/static/media/revi.02c6a9cd2464e9a09907.png",
+    "static/media/dodi.png": "/skripsi-mjp-polnep/static/media/dodi.4f97ccaac342707d1e9f.png",
+    "static/media/adi.png": "/skripsi-mjp-polnep/static/media/adi.dd3104b52f18080972c2.png",
+    "static/media/sari.png": "/skripsi-mjp-polnep/static/media/sari.c056dd79d6c2770169ff.png",
+    "static/media/fajar.png": "/skripsi-mjp-polnep/static/media/fajar.462e23f2d3b749942efc.png",
+    "static/media/marisa.png": "/skripsi-mjp-polnep/static/media/marisa.62d4ddae5f48d65dd804.png",
+    "static/media/candra.png": "/skripsi-mjp-polnep/static/media/candra.c4b25417c0450afa14bf.png",
+    "static/media/rianta.png": "/skripsi-mjp-polnep/static/media/rianta.a323c379f215b5fe4915.png",
+    "static/media/janne.png": "/skripsi-mjp-polnep/static/media/janne.d05f451fd01033117ffa.png",
+    "static/media/holpu.png": "/skripsi-mjp-polnep/static/media/holpu.c97e908d3b7c40b0e45b.png",
+    "static/media/web-logo3.png": "/skripsi-mjp-polnep/static/media/web-logo3.fc6b63d2d489054c928e.png",
+    "index.html": "/skripsi-mjp-polnep/index.html",
+    "main.892af0b3.css.map": "/skripsi-mjp-polnep/static/css/main.892af0b3.css.map",
+    "main.de824d30.js.map": "/skripsi-mjp-polnep/static/js/main.de824d30.js.map",
+    "453.36a4fe2a.chunk.js.map": "/skripsi-mjp-polnep/static/js/453.36a4fe2a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.892af0b3.css",
+    "static/js/main.de824d30.js"
+  ]
+}
